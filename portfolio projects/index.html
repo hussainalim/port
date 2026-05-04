@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hussain Ali - Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main>
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img src="./ima/lol.PNG" alt="Hussain Ali" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Hussain Ali">Hussain Ali</h1>
+          <p class="title">Data Scientist</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+      </div>
+
+      <div class="sidebar-info_more">
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:huassau567567@gmail.com" class="contact-link">huassau567567@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a href="tel:+9647860555054" class="contact-link">+964 786 055 5054</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="2004-11-02">November 02, 2004</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Baghdad, Iraq</address>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/hussain-ali1019/" class="social-link" target="_blank">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+
+    <div class="main-content">
+      <nav class="navbar">
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>About</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Experience</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+        </ul>
+      </nav>
+
+      <article class="about active" data-page="about">
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            A distinguished and ambitious engineering student and multi-tasker specializing in one of the most advanced disciplines. With a strong foundation
+in the data field, I bring exceptional analytical skills and a forward-thinking vision. Passionate about continuous learning and innovation, I thrive in
+challenging environments. Recognized for my ability to inspire and motivate others, I have served as an instructor, simplifying complex concepts in
+machine learning, mathematics, and data analysis into intuitive understanding through hands-on training.
+          </p>
+        </section>
+
+        <section class="service">
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/machine-learning.png" alt="machine learning icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Machine Learning</h4>
+                <p class="service-item-text">Developing intelligent models for classification and prediction in real-world datasets.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/deep-learning-2.png" alt="deep learning icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Deep Learning</h4>
+                <p class="service-item-text">Designing neural network models for complex prediction, classification, and pattern recognition tasks.</p>
+              </div>
+            </li>
+
+            
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/computer.png" alt="computer vision icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Computer Vision</h4>
+                <p class="service-item-text">Developing image-based AI systems for detection, recognition, and medical imaging applications.</p>
+              </div>
+            </li>
+
+            
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/data-analysis.png" alt="data science icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Data Science</h4>
+                <p class="service-item-text">Building data-driven solutions that combine statistics, programming, and domain understanding.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/data-analysis.png" alt="data analysis icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Data Analysis</h4>
+                <p class="service-item-text">Cleaning, exploring, and visualizing data to extract meaningful insights.</p>
+              </div>
+            </li>
+
+            
+
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/3d-modeling.png" alt="model deployment icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Model Deployment</h4>
+                <p class="service-item-text">Preparing trained models for practical use through simple, accessible, and reliable applications.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/ai.png" alt="ai specialization icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI Specialization</h4>
+                <p class="service-item-text">Studying and teaching practical AI concepts, from machine learning foundations to applied model development.</p>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./images/leadership.png" alt="leadership icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Leadership</h4>
+                <p class="service-item-text">Leading teams and projects, empowering peers, and inspiring innovation.</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <div class="modal-container" data-modal-container>
+          <div class="overlay" data-overlay></div>
+          <section class="testimonials-modal">
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./images/image1.PNG" alt="Hussain Ali" width="80" data-modal-img>
+              </figure>
+            </div>
+            <div class="modal-content">
+              <h4 class="h3 modal-title" data-modal-title>Hussain Ali</h4>
+              <time datetime="2026-05-04">May 04, 2026</time>
+              <div data-modal-text>
+                <p>Portfolio testimonial details.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <article class="resume" data-page="resume">
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">University of Baghdad</h4>
+              <p class="timeline-text">Information and Communication Engineering</p>
+              <span>2022 - 2026</span>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Certificates</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google Data Analytics Professional Certificate</h4>
+              <span>July 23, 2024</span>
+              <p class="timeline-text">Gained hands-on experience in data cleaning, analysis, and visualization using tools like SQL, R, and Tableau.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Google Advanced Data Analytics Professional Certificate</h4>
+              <span>Aug 26, 2024</span>
+              <p class="timeline-text">Developed advanced skills in regression, machine learning, and data modeling, enhancing real-world problem-solving capabilities.</p>
+            </li>
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Stanford Machine Learning Specialization Certificate</h4>
+              <span>Oct 24, 2024</span>
+              <p class="timeline-text">Studied under Andrew Ng to master supervised learning, neural networks, and real-world AI application techniques.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="skill">
+          <h3 class="h3 skills-title">My skills</h3>
+          <ul class="skills-list content-card">
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Python</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">SQL</h5><data value="85">85%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Math</h5><data value="85">85%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Machine Learning</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Deep Learning</h5><data value="70">70%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 70%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Computer Vision</h5><data value="75">75%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 75%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Statistics</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Big Data</h5><data value="75">75%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 75%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Excel</h5><data value="85">85%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Tableau</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Information Technology</h5><data value="75">75%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 75%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Programming Skills</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Problem Solving</h5><data value="85">85%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 85%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Analytical Skills</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Leadership & Communication</h5><data value="90">90%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 90%;"></div></div>
+            </li>
+            <li class="skills-item">
+              <div class="title-wrapper"><h5 class="h5">Time Management</h5><data value="80">80%</data></div>
+              <div class="skill-progress-bg"><div class="skill-progress-fill" style="width: 80%;"></div></div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="experience" data-page="experience">
+        <header>
+          <h2 class="h2 article-title">Experience</h2>
+        </header>
+
+        <section class="timeline">
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Work Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Data Science Instructor - Aon</h4>
+              <span>2025 - Present | Baghdad</span>
+              <p class="timeline-text">
+                I trained students from diverse backgrounds to go beyond AI development by mastering the mathematical intuition behind machine learning, covering matrices, statistics, and data analysis through hands-on case studies and rigorous training.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="experience-blocks">
+          <h3 class="h3 experience-blocks-title">AI Specialization Course</h3>
+          <ul class="service-list ai-course-videos">
+            <li class="service-item">
+              <div class="service-content-box">
+                <div class="video-embed">
+                  <video controls preload="auto" data-preview-frame="0.5">
+                    <source src="./images/Secondvideo.mp4#t=0.5" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="service-content-box">
+                <div class="video-embed">
+                  <video controls preload="auto" data-preview-frame="0.5">
+                    <source src="./images/Firstvid.mp4#t=0.5" type="video/mp4">
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="experience-blocks">
+          <h3 class="h3 experience-blocks-title">Some course Content</h3>
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="logo-youtube"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Classification Lecture</h4>
+                <p class="service-item-text">This is "Lecture 6" where i have explain Classification in Ai indepth</p>
+                <a href="https://youtu.be/4XStxFBsw6Y" class="experience-link">View Full Lecture</a>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="logo-youtube"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Support Vector Machine Lecture</h4>
+                <p class="service-item-text">This is "Lecture 10" Where i have explained SVM and End to end project in depth</p>
+                <a href="https://www.youtube.com/watch?v=R1sUca0s7Vw" class="experience-link">View Full Lecture</a>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="logo-youtube"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Ensemble Learning Lecture</h4>
+                <p class="service-item-text">This is "Lecture 13" where i have explained Ensemble Learning and End to end project in depth</p>
+                <a href="https://www.youtube.com/watch?v=6S_b4M05tcI" class="experience-link">View Full Lecture</a>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="experience-blocks">
+          <h3 class="h3 experience-blocks-title">Ai Course Projects</h3>
+          <ul class="service-list">
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="folder-open-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">House Prices Prediction</h4>
+                <p class="service-item-text">Implementing EDA and Building a Full Machine learning Project to predict House Prices</p>
+                <a href="https://github.com/hussainalim/Ai-specialization-Course-Projects/tree/main/House%20Prices%20Prediction" class="experience-link">View project</a>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="folder-open-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Customer Churn Prediction</h4>
+                <p class="service-item-text">Implementing EDA and Building a Full Machine learning Project to predict Customer Churn</p>
+                <a href="https://github.com/hussainalim/Ai-specialization-Course-Projects/tree/main/Customer%20Churn%20Prediction" class="experience-link">view project</a>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="folder-open-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Loan Approval Prediction</h4>
+                <p class="service-item-text">Implementing EDA and Building a Full Machine learning Project to predict Loan Approval</p>
+                <a href="https://github.com/hussainalim/Ai-specialization-Course-Projects/tree/main/Loan%20Approval%20Predcition" class="experience-link">View project</a>
+              </div>
+            </li>
+            <li class="service-item">
+              <div class="icon-box experience-card-icon"><ion-icon name="folder-open-outline"></ion-icon></div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Rain Fall Prediction</h4>
+                <p class="service-item-text">Implementing EDA and Building a Full Machine learning Project to predict Rain Fall</p>
+                <a href="https://github.com/hussainalim/Ai-specialization-Course-Projects/tree/main/Rain%20Fall%20Prediction" class="experience-link">View project</a>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="portfolio" data-page="portfolio">
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+          <div class="filter-select-box">
+            <button class="filter-select" data-select>
+              <div class="select-value" data-selecct-value>Select category</div>
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+          </div>
+
+        <ul class="project-list">
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/hussainalim/NetworkClassifier" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/network.jpg" alt="network Project" loading="lazy">
+                </figure>
+                <h3 class="project-title">Network Attack Detection</h3>
+                <p class="project-category">AI / Data Science</p>
+                <p class="project-brief">Built a classifier to detect suspicious network activity and separate attack traffic from normal behavior.</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/hussainalim/Image-Segmentation-using-Advanced-Computer-Vision" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/Model Architecture.png" alt="Graduation Project" loading="lazy">
+                </figure>
+                <h3 class="project-title">Image Segmentation using Advanced Computer Vision</h3>
+                <p class="project-category">AI / Data Science</p>
+                <p class="project-brief">Reimplemented an advanced computer vision paper and reproduced image segmentation results.</p>
+              </a>
+            </li>
+
+
+          
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/hussainalim/MonkeyPox" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/ mp.jpeg" alt="MonkeyPox Project" loading="lazy">
+                </figure>
+                <h3 class="project-title">MonkeyPox Detection</h3>
+                <p class="project-category">AI / Data Science</p>
+                <p class="project-brief">Developed an image-based model to help classify MonkeyPox cases from visual medical data.</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="data science">
+              <a href="https://github.com/hussainalim/ADHD" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/ADHD.png" alt="ADHD Datathon" loading="lazy">
+                </figure>
+                <h3 class="project-title">ADHD Datathon</h3>
+                <p class="project-category">AI / Data Science</p>
+                <p class="project-brief">Analyzed behavioral and clinical data to build machine learning insights for an ADHD datathon challenge.</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="data analysis">
+              <a href="https://public.tableau.com/app/profile/hussain.ali.mohammed/viz/firstt_17249390430760/Dashboard1" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/first.jpeg" alt="British Airways Review" loading="lazy">
+                </figure>
+                <h3 class="project-title">British Airways Review</h3>
+                <p class="project-category">Data Analysis</p>
+                <p class="project-brief">Created a Tableau dashboard to explore customer reviews, ratings, and airline service patterns.</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="data analysis">
+              <a href="https://public.tableau.com/app/profile/hussain.ali.mohammed/viz/Second_17249628265430/KingCountyHouseSales" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/second.jpeg" alt="House Prediction Analysis" loading="lazy">
+                </figure>
+                <h3 class="project-title">House Prediction Analysis</h3>
+                <p class="project-category">Data Analysis</p>
+                <p class="project-brief">Visualized King County housing data to uncover price trends, location effects, and sales patterns.</p>
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="more projects">
+              <a href="https://www.linkedin.com/in/hussain-ali1019/" target="_blank">
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+                  <img src="./images/12.jpeg" alt="More projects" loading="lazy">
+                </figure>
+                <h3 class="project-title">For more engaging and impactful projects, feel free to visit my LinkedIn profile.</h3>
+                <p class="project-category">More Projects</p>
+                <p class="project-brief">Explore more projects, achievements, and updates through my LinkedIn profile.</p>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <article class="blog" data-page="blog">
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+          <ul class="blog-posts-list">
+            <li class="blog-post-item">
+              <a href="https://www.linkedin.com/in/hussain-ali1019/" target="_blank">
+                <figure class="blog-banner-box">
+                  <img src="./images/uobspek.jpeg" alt="University of Baghdad Conference" loading="lazy">
+                </figure>
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Conference</p>
+                    <span class="dot"></span>
+                    <time datetime="2024-11-04">November 04, 2024</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">University of Baghdad Conference</h3>
+                  <p class="blog-text">
+                    Delivered a motivational talk at the University of Baghdad, sharing my personal journey of growth, challenges, and achievements to inspire students in their academic and professional pursuits.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://www.linkedin.com/in/hussain-ali1019/" target="_blank">
+                <figure class="blog-banner-box">
+                  <img src="./images/IMG_2242.jpg" alt="AI specialization course" loading="lazy">
+                </figure>
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">AI Course</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-01-01">2025</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">AI Specialization Course</h3>
+                  <p class="blog-text">
+                    Shared practical AI and machine learning concepts through hands-on lessons focused on mathematical intuition and real-world applications.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://www.linkedin.com/in/hussain-ali1019/" target="_blank">
+                <figure class="blog-banner-box">
+                  <img src="./images/IMG_7290.JPG" alt="Data science instruction" loading="lazy">
+                </figure>
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Achievement</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-01-01">2025</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Award & Recognition</h3>
+                  <p class="blog-text">
+                    Awarded 1st place in the Student Contribution Competition at
+Al-Khwarizmi College of Engineering in recognition of
+outstanding participation and achievements in academic
+competitions.
+                  </p>
+                </div>
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="https://www.linkedin.com/in/hussain-ali1019/" target="_blank">
+                <figure class="blog-banner-box">
+                  <img src="./images/uown.jpeg" alt="Warith Al-Anbiyaa University Competition" loading="lazy">
+                </figure>
+                <div class="blog-content">
+                  <div class="blog-meta">
+                    <p class="blog-category">Competition</p>
+                    <span class="dot"></span>
+                    <time datetime="2025-04-16">April 16, 2025</time>
+                  </div>
+                  <h3 class="h3 blog-item-title">Warith Al-Anbiyaa University Competition</h3>
+                  <p class="blog-text">
+                    Awarded Third Place in the AI Competition hosted by Warith Al-Anbiyaa University, recognizing excellence in innovation and applied artificial intelligence.
+                  </p>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
